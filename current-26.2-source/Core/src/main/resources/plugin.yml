@@ -1,0 +1,19 @@
+name: ExcellentShop
+main: su.nightexpress.excellentshop.ShopPlugin
+version: '${project.version}'
+description: Advanced shop plugin with a lot of cool features!
+author: NightExpress
+depend: [ nightcore ]
+softdepend:
+  - WorldGuard
+  - Lands
+  - Kingdoms
+  - AdvancedRegionMarket
+  - GriefPrevention
+  - HuskClaims
+  - ExcellentClaims
+  - PlaceholderAPI
+  - ProtocolLib
+  - packetevents
+  - PlotSquared
+api-version: 1.21

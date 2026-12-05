@@ -1,0 +1,5 @@
+/.idea/
+/.vscode/
+**/pom.xml.versionsBackup
+**/target/
+!src/**/target/
